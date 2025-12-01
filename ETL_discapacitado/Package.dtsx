@@ -1,0 +1,2980 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/30/2025 1:50:22 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LAPTOP-7LQUEKQ5"
+  DTS:CreatorName="LAPTOP-7LQUEKQ5\CESAR"
+  DTS:DTSID="{94322F4C-D8ED-4EAB-B0F8-95ACADDE10EE}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5467.0"
+  DTS:LocaleID="10250"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="17"
+  DTS:VersionGUID="{F56F2D43-D004-4F94-A509-9B9616EEEB3A}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Administrador de conexiones con Excel 12]"
+      DTS:CreationName="EXCEL"
+      DTS:DTSID="{3A7A5DD2-B8C2-41FE-A17D-CABCBA16ACB0}"
+      DTS:ObjectName="Administrador de conexiones con Excel 12">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="0"
+          DTS:ConnectRetryInterval="0"
+          DTS:ConnectionString="Provider=Microsoft.Jet.OLEDB.4.0;Data Source=C:\Users\CESAR\OneDrive\Escritorio\carrera ADM.DE SISTEMA\zegel\6to ciclo\Laboratorio de Integración V Desarrollo y Despliegue de Un Software de Inteligencia de Negocios\base de datos 2  - copia.xls;Extended Properties=&quot;Excel 8.0;HDR=YES&quot;;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[LAPTOP-7LQUEKQ5.Discapacidad]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{AF708794-DBB7-4848-8BAB-6EE5565AF68A}"
+      DTS:ObjectName="LAPTOP-7LQUEKQ5.Discapacidad">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=LAPTOP-7LQUEKQ5;Initial Catalog=Discapacidad;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Package-{AF708794-DBB7-4848-8BAB-6EE5565AF68A}LAPTOP-7LQUEKQ5.Discapacidad;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Ayuda_Biomecanicas"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{E8B7B0E3-19A5-40DF-8D76-68FC6F863B94}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Ayuda_Biomecanicas"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Barrera_Capacidad"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{804856F1-A5A9-442A-85DD-ED2DAC39F5D1}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Barrera_Capacidad"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Carrera"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{108CA7FE-20E0-4C70-BB8E-BD3B2FBB1106}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Carrera"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Discapacidades"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{9F1D0899-2ADE-476A-8EF5-ED817EF64D0E}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Discapacidades"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Distrito"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{9561472C-DC69-4815-9E9D-0300AB978852}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Distrito"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Distrito\Conditional Split"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Conditional Split"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Distrito\Conditional Split.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Distrito\Conditional Split.Inputs[Conditional Split Input].Columns[DISTRITO_conv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="DISTRITO_conv"
+                      lineageId="Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Distrito\Conditional Split.Outputs[Case 1]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Case 1"
+                  synchronousInputId="Package\Distrito\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">![ISNULL](#{Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]}) &amp;&amp; [TRIM](#{Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]}) != ""</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">!ISNULL(DISTRITO_conv) &amp;&amp; TRIM(DISTRITO_conv) != ""</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Distrito\Conditional Split.Outputs[Conditional Split Default Output]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Conditional Split Default Output"
+                  synchronousInputId="Package\Distrito\Conditional Split.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Distrito\Conditional Split.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\Distrito\Conditional Split.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Distrito\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Distrito\Data Conversion"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Data Conversion"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Distrito\Data Conversion.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Distrito\Data Conversion.Inputs[Data Conversion Input].Columns[DISTRITO]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="DISTRITO"
+                      lineageId="Package\Distrito\Excel Source.Outputs[Excel Source Output].Columns[DISTRITO]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Distrito\Data Conversion.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\Distrito\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="100"
+                      lineageId="Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]"
+                      name="DISTRITO_conv"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Distrito\Excel Source.Outputs[Excel Source Output].Columns[DISTRITO]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Distrito\Data Conversion.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\Distrito\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Distrito\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Distrito\Excel Source"
+              componentClassID="Microsoft.ExcelSource"
+              contactInfo="Excel Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Excel Source"
+              name="Excel Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">'base de datos$'</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mapping from parameters in the SQL command to variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Distrito\Excel Source.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Administrador de conexiones con Excel 12]"
+                  connectionManagerRefId="Package.ConnectionManagers[Administrador de conexiones con Excel 12]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Distrito\Excel Source.Outputs[Excel Source Output]"
+                  name="Excel Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].Columns[DISTRITO]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[DISTRITO]"
+                      length="255"
+                      lineageId="Package\Distrito\Excel Source.Outputs[Excel Source Output].Columns[DISTRITO]"
+                      name="DISTRITO"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[IDENTIFICADOR]"
+                      dataType="r8"
+                      name="IDENTIFICADOR" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[SEXO]"
+                      dataType="wstr"
+                      length="255"
+                      name="SEXO" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[PROVINCIA]"
+                      dataType="wstr"
+                      length="255"
+                      name="PROVINCIA" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[DISTRITO]"
+                      dataType="wstr"
+                      length="255"
+                      name="DISTRITO" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[ESTADO_CIVIL]"
+                      dataType="wstr"
+                      length="255"
+                      name="ESTADO_CIVIL" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[VIVIENDA]"
+                      dataType="wstr"
+                      length="255"
+                      name="VIVIENDA" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[TIPO_VIVIENDA]"
+                      dataType="wstr"
+                      length="255"
+                      name="TIPO_VIVIENDA" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[MIEMBROS_DE_FAMILIA]"
+                      dataType="wstr"
+                      length="255"
+                      name="MIEMBROS_DE_FAMILIA" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[INGRESO_MENSUAL]"
+                      dataType="wstr"
+                      length="255"
+                      name="INGRESO_MENSUAL" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[CALIFICACION_SISFOH]"
+                      dataType="wstr"
+                      length="255"
+                      name="CALIFICACION_SISFOH" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[GRADO_ACADEMICO]"
+                      dataType="wstr"
+                      length="255"
+                      name="GRADO_ACADEMICO" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[CARRERA]"
+                      dataType="wstr"
+                      length="255"
+                      name="CARRERA" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[TIENE_OFICIO/CAPACITACION]"
+                      dataType="wstr"
+                      length="255"
+                      name="TIENE_OFICIO/CAPACITACION" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[OFICIO_CAPACITACION]"
+                      dataType="wstr"
+                      length="255"
+                      name="OFICIO_CAPACITACION" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[SITUACION_LABORAL]"
+                      dataType="wstr"
+                      length="255"
+                      name="SITUACION_LABORAL" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[DISCAPACIDADES]"
+                      dataType="wstr"
+                      length="255"
+                      name="DISCAPACIDADES" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[SEGUROS]"
+                      dataType="wstr"
+                      length="255"
+                      name="SEGUROS" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[AYUDAS_BIOMECANICAS]"
+                      dataType="wstr"
+                      length="255"
+                      name="AYUDAS_BIOMECANICAS" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[METODOS_DE_COMUNICACION_INCLUSIVA]"
+                      dataType="wstr"
+                      length="255"
+                      name="METODOS_DE_COMUNICACION_INCLUSIVA" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[INSTITUCIONES]"
+                      dataType="wstr"
+                      length="255"
+                      name="INSTITUCIONES" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[CARNE_DE_DISCAPACIDAD]"
+                      dataType="wstr"
+                      length="255"
+                      name="CARNE_DE_DISCAPACIDAD" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[BENEFICIOS_CONADIS]"
+                      dataType="wstr"
+                      length="255"
+                      name="BENEFICIOS_CONADIS" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[BARRERAS_DE_CAPACIDAD]"
+                      dataType="wstr"
+                      length="255"
+                      name="BARRERAS_DE_CAPACIDAD" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Output].ExternalColumns[LUGAR_DE_BARRERAS]"
+                      dataType="wstr"
+                      length="255"
+                      name="LUGAR_DE_BARRERAS" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output]"
+                  isErrorOut="true"
+                  name="Excel Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output].Columns[DISTRITO]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Distrito\Excel Source.Outputs[Excel Source Error Output].Columns[DISTRITO]"
+                      name="DISTRITO" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Distrito\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[DIM_DISTRITO]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Distrito\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LAPTOP-7LQUEKQ5.Discapacidad]"
+                  connectionManagerRefId="Package.ConnectionManagers[LAPTOP-7LQUEKQ5.Discapacidad]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DISTRITO_conv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="DISTRITO_conv"
+                      cachedSortKeyPosition="1"
+                      externalMetadataColumnId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DISTRITO]"
+                      lineageId="Package\Distrito\Sort.Outputs[Sort Output].Columns[DISTRITO_conv]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ID_DISTRITO]"
+                      dataType="i4"
+                      name="ID_DISTRITO" />
+                    <externalMetadataColumn
+                      refId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DISTRITO]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      name="DISTRITO" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Distrito\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Distrito\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Distrito\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Distrito\Sort"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Distrito\Sort.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Distrito\Sort.Inputs[Sort Input].Columns[DISTRITO]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="DISTRITO"
+                      lineageId="Package\Distrito\Excel Source.Outputs[Excel Source Output].Columns[DISTRITO]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Distrito\Sort.Inputs[Sort Input].Columns[DISTRITO_conv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="DISTRITO_conv"
+                      lineageId="Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Distrito\Sort.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Distrito\Sort.Outputs[Sort Output].Columns[DISTRITO]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Distrito\Sort.Outputs[Sort Output].Columns[DISTRITO]"
+                      name="DISTRITO">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Distrito\Excel Source.Outputs[Excel Source Output].Columns[DISTRITO]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Distrito\Sort.Outputs[Sort Output].Columns[DISTRITO_conv]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      lineageId="Package\Distrito\Sort.Outputs[Sort Output].Columns[DISTRITO_conv]"
+                      name="DISTRITO_conv"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Distrito\Data Conversion.Outputs[Data Conversion Output].Columns[DISTRITO_conv]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Distrito.Paths[Case 1]"
+              endId="Package\Distrito\Sort.Inputs[Sort Input]"
+              name="Case 1"
+              startId="Package\Distrito\Conditional Split.Outputs[Case 1]" />
+            <path
+              refId="Package\Distrito.Paths[Data Conversion Output]"
+              endId="Package\Distrito\Conditional Split.Inputs[Conditional Split Input]"
+              name="Data Conversion Output"
+              startId="Package\Distrito\Data Conversion.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\Distrito.Paths[Excel Source Output]"
+              endId="Package\Distrito\Data Conversion.Inputs[Data Conversion Input]"
+              name="Excel Source Output"
+              startId="Package\Distrito\Excel Source.Outputs[Excel Source Output]" />
+            <path
+              refId="Package\Distrito.Paths[Sort Output]"
+              endId="Package\Distrito\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Sort Output"
+              startId="Package\Distrito\Sort.Outputs[Sort Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Grado_Academico"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{5D4A25C8-DF85-43E2-ADE1-52291D94803E}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Grado_Academico"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Institución"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{9C64B680-943B-4DD1-A1A3-DB44EB2249E0}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Institución"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Limpieza"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tarea Ejecutar SQL"
+      DTS:Disabled="True"
+      DTS:DTSID="{B7E4271B-5F93-4784-ADC9-86A4E05C1FB3}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Limpieza"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Lugar_Barrera"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{3D0522F2-D54A-47BA-BABD-12FCC17F55CD}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Lugar_Barrera"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Metodo_Comunicación"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{456CF124-C41F-4BEA-AE40-F793BD2C64BF}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Metodo_Comunicación"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Persona_Discapacitado"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{E518481C-265D-4736-A42F-83D94E8C0B61}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Persona_Discapacitado"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Provincia"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{A9A72E48-9EBC-458E-82C0-C998C2514A27}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Provincia"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Provincia\Conditional Split"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Conditional Split"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Provincia\Conditional Split.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Provincia\Conditional Split.Inputs[Conditional Split Input].Columns[PROVINCIA_conv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="PROVINCIA_conv"
+                      lineageId="Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Provincia\Conditional Split.Outputs[Case 1]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Case 1"
+                  synchronousInputId="Package\Provincia\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">![ISNULL](#{Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]}) &amp;&amp; [TRIM](#{Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]}) != ""</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">!ISNULL(PROVINCIA_conv) &amp;&amp; TRIM(PROVINCIA_conv) != ""</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Provincia\Conditional Split.Outputs[Conditional Split Default Output]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Conditional Split Default Output"
+                  synchronousInputId="Package\Provincia\Conditional Split.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Provincia\Conditional Split.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\Provincia\Conditional Split.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Provincia\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Provincia\Data Conversion"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Data Conversion"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Provincia\Data Conversion.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Provincia\Data Conversion.Inputs[Data Conversion Input].Columns[PROVINCIA]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="PROVINCIA"
+                      lineageId="Package\Provincia\Excel Source.Outputs[Excel Source Output].Columns[PROVINCIA]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Provincia\Data Conversion.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\Provincia\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="100"
+                      lineageId="Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]"
+                      name="PROVINCIA_conv"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\Provincia\Excel Source.Outputs[Excel Source Output].Columns[PROVINCIA]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Provincia\Data Conversion.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\Provincia\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Provincia\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Provincia\Excel Source"
+              componentClassID="Microsoft.ExcelSource"
+              contactInfo="Excel Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Excel Source"
+              name="Excel Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">'base de datos$'</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mapping from parameters in the SQL command to variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Provincia\Excel Source.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Administrador de conexiones con Excel 12]"
+                  connectionManagerRefId="Package.ConnectionManagers[Administrador de conexiones con Excel 12]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Provincia\Excel Source.Outputs[Excel Source Output]"
+                  name="Excel Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].Columns[PROVINCIA]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[PROVINCIA]"
+                      length="255"
+                      lineageId="Package\Provincia\Excel Source.Outputs[Excel Source Output].Columns[PROVINCIA]"
+                      name="PROVINCIA"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[IDENTIFICADOR]"
+                      dataType="r8"
+                      name="IDENTIFICADOR" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[SEXO]"
+                      dataType="wstr"
+                      length="255"
+                      name="SEXO" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[PROVINCIA]"
+                      dataType="wstr"
+                      length="255"
+                      name="PROVINCIA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[DISTRITO]"
+                      dataType="wstr"
+                      length="255"
+                      name="DISTRITO" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[ESTADO_CIVIL]"
+                      dataType="wstr"
+                      length="255"
+                      name="ESTADO_CIVIL" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[VIVIENDA]"
+                      dataType="wstr"
+                      length="255"
+                      name="VIVIENDA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[TIPO_VIVIENDA]"
+                      dataType="wstr"
+                      length="255"
+                      name="TIPO_VIVIENDA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[MIEMBROS_DE_FAMILIA]"
+                      dataType="wstr"
+                      length="255"
+                      name="MIEMBROS_DE_FAMILIA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[INGRESO_MENSUAL]"
+                      dataType="wstr"
+                      length="255"
+                      name="INGRESO_MENSUAL" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[CALIFICACION_SISFOH]"
+                      dataType="wstr"
+                      length="255"
+                      name="CALIFICACION_SISFOH" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[GRADO_ACADEMICO]"
+                      dataType="wstr"
+                      length="255"
+                      name="GRADO_ACADEMICO" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[CARRERA]"
+                      dataType="wstr"
+                      length="255"
+                      name="CARRERA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[TIENE_OFICIO/CAPACITACION]"
+                      dataType="wstr"
+                      length="255"
+                      name="TIENE_OFICIO/CAPACITACION" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[OFICIO_CAPACITACION]"
+                      dataType="wstr"
+                      length="255"
+                      name="OFICIO_CAPACITACION" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[SITUACION_LABORAL]"
+                      dataType="wstr"
+                      length="255"
+                      name="SITUACION_LABORAL" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[DISCAPACIDADES]"
+                      dataType="wstr"
+                      length="255"
+                      name="DISCAPACIDADES" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[SEGUROS]"
+                      dataType="wstr"
+                      length="255"
+                      name="SEGUROS" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[AYUDAS_BIOMECANICAS]"
+                      dataType="wstr"
+                      length="255"
+                      name="AYUDAS_BIOMECANICAS" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[METODOS_DE_COMUNICACION_INCLUSIVA]"
+                      dataType="wstr"
+                      length="255"
+                      name="METODOS_DE_COMUNICACION_INCLUSIVA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[INSTITUCIONES]"
+                      dataType="wstr"
+                      length="255"
+                      name="INSTITUCIONES" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[CARNE_DE_DISCAPACIDAD]"
+                      dataType="wstr"
+                      length="255"
+                      name="CARNE_DE_DISCAPACIDAD" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[BENEFICIOS_CONADIS]"
+                      dataType="wstr"
+                      length="255"
+                      name="BENEFICIOS_CONADIS" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[BARRERAS_DE_CAPACIDAD]"
+                      dataType="wstr"
+                      length="255"
+                      name="BARRERAS_DE_CAPACIDAD" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Output].ExternalColumns[LUGAR_DE_BARRERAS]"
+                      dataType="wstr"
+                      length="255"
+                      name="LUGAR_DE_BARRERAS" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output]"
+                  isErrorOut="true"
+                  name="Excel Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output].Columns[PROVINCIA]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Provincia\Excel Source.Outputs[Excel Source Error Output].Columns[PROVINCIA]"
+                      name="PROVINCIA" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Provincia\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[DIM_PROVINCIA]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Provincia\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LAPTOP-7LQUEKQ5.Discapacidad]"
+                  connectionManagerRefId="Package.ConnectionManagers[LAPTOP-7LQUEKQ5.Discapacidad]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[PROVINCIA_conv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="PROVINCIA_conv"
+                      cachedSortKeyPosition="1"
+                      externalMetadataColumnId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PROVINCIA]"
+                      lineageId="Package\Provincia\Sort.Outputs[Sort Output].Columns[PROVINCIA_conv]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ID_PROVINCIA]"
+                      dataType="i4"
+                      name="ID_PROVINCIA" />
+                    <externalMetadataColumn
+                      refId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PROVINCIA]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      name="PROVINCIA" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Provincia\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Provincia\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Provincia\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Provincia\Sort"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Provincia\Sort.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Provincia\Sort.Inputs[Sort Input].Columns[PROVINCIA]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="PROVINCIA"
+                      lineageId="Package\Provincia\Excel Source.Outputs[Excel Source Output].Columns[PROVINCIA]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\Provincia\Sort.Inputs[Sort Input].Columns[PROVINCIA_conv]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="PROVINCIA_conv"
+                      lineageId="Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Provincia\Sort.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Provincia\Sort.Outputs[Sort Output].Columns[PROVINCIA]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\Provincia\Sort.Outputs[Sort Output].Columns[PROVINCIA]"
+                      name="PROVINCIA">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Provincia\Excel Source.Outputs[Excel Source Output].Columns[PROVINCIA]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Provincia\Sort.Outputs[Sort Output].Columns[PROVINCIA_conv]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      lineageId="Package\Provincia\Sort.Outputs[Sort Output].Columns[PROVINCIA_conv]"
+                      name="PROVINCIA_conv"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\Provincia\Data Conversion.Outputs[Data Conversion Output].Columns[PROVINCIA_conv]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Provincia.Paths[Case 1]"
+              endId="Package\Provincia\Sort.Inputs[Sort Input]"
+              name="Case 1"
+              startId="Package\Provincia\Conditional Split.Outputs[Case 1]" />
+            <path
+              refId="Package\Provincia.Paths[Data Conversion Output]"
+              endId="Package\Provincia\Conditional Split.Inputs[Conditional Split Input]"
+              name="Data Conversion Output"
+              startId="Package\Provincia\Data Conversion.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\Provincia.Paths[Excel Source Output]"
+              endId="Package\Provincia\Data Conversion.Inputs[Data Conversion Input]"
+              name="Excel Source Output"
+              startId="Package\Provincia\Excel Source.Outputs[Excel Source Output]" />
+            <path
+              refId="Package\Provincia.Paths[Sort Output]"
+              endId="Package\Provincia\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Sort Output"
+              startId="Package\Provincia\Sort.Outputs[Sort Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Tipo_Vivienda"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{87C10622-CF3D-460E-A8D9-DBE52E024790}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Tipo_Vivienda"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Vivienda"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:Disabled="True"
+      DTS:DTSID="{9D2FCD5E-0F1E-4402-A210-7B694636731E}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Vivienda"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción]"
+      DTS:CreationName=""
+      DTS:DTSID="{A1006BFB-E433-49C9-96A1-C136AEAAF3E3}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción"
+      DTS:To="Package\Provincia" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{EB2D0E30-6EE9-4AEA-AC04-BA4F41D3A2CE}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 1"
+      DTS:To="Package\Distrito" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 10]"
+      DTS:CreationName=""
+      DTS:DTSID="{01A24A8E-E8D3-4D5A-B560-7CD20C820C9B}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 10"
+      DTS:To="Package\Vivienda" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 11]"
+      DTS:CreationName=""
+      DTS:DTSID="{29EDC910-5946-45C2-913D-5EED83CA6BE9}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 11"
+      DTS:To="Package\Tipo_Vivienda" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 12]"
+      DTS:CreationName=""
+      DTS:DTSID="{28A44475-183F-4D81-8C6B-19D2D1ACC7A7}"
+      DTS:From="Package\Provincia"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 12"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 13]"
+      DTS:CreationName=""
+      DTS:DTSID="{E7121A7D-6F5F-427E-A284-1B275909F620}"
+      DTS:From="Package\Distrito"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 13"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 14]"
+      DTS:CreationName=""
+      DTS:DTSID="{38B4616A-87FE-45B3-B44A-0713C384C188}"
+      DTS:From="Package\Discapacidades"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 14"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 15]"
+      DTS:CreationName=""
+      DTS:DTSID="{27413FC0-D155-4C92-85D7-483ED0EAF27C}"
+      DTS:From="Package\Ayuda_Biomecanicas"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 15"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 16]"
+      DTS:CreationName=""
+      DTS:DTSID="{6FCB71E4-A972-4A92-ACF3-076DD4999422}"
+      DTS:From="Package\Grado_Academico"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 16"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 17]"
+      DTS:CreationName=""
+      DTS:DTSID="{76D512C7-93DA-45C0-AB7E-75463920F466}"
+      DTS:From="Package\Lugar_Barrera"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 17"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 18]"
+      DTS:CreationName=""
+      DTS:DTSID="{4ED32352-2DED-4B3D-902A-D15DFBF70C27}"
+      DTS:From="Package\Metodo_Comunicación"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 18"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 19]"
+      DTS:CreationName=""
+      DTS:DTSID="{42CFAA3B-906F-42F1-AEA3-B4FA7F3F35F5}"
+      DTS:From="Package\Barrera_Capacidad"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 19"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{83A441B7-4A2B-4C1B-A4EA-BE731F38E89D}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 2"
+      DTS:To="Package\Discapacidades" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 20]"
+      DTS:CreationName=""
+      DTS:DTSID="{CB8F0916-D75F-4A51-8DFD-951DFB5D2161}"
+      DTS:From="Package\Institución"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 20"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 21]"
+      DTS:CreationName=""
+      DTS:DTSID="{4CDBB1AA-06EC-475B-B202-16DA4D48A21C}"
+      DTS:From="Package\Carrera"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 21"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 22]"
+      DTS:CreationName=""
+      DTS:DTSID="{59E654AF-02C1-41C5-A4DB-EF6A68D3823B}"
+      DTS:From="Package\Vivienda"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 22"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 23]"
+      DTS:CreationName=""
+      DTS:DTSID="{AF8CFEC7-9AA5-416F-9413-C4B5C2480C09}"
+      DTS:From="Package\Tipo_Vivienda"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 23"
+      DTS:To="Package\Persona_Discapacitado" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 3]"
+      DTS:CreationName=""
+      DTS:DTSID="{A32C57C5-04A3-40F6-8AE8-01D5EC7D648A}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 3"
+      DTS:To="Package\Ayuda_Biomecanicas" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 4]"
+      DTS:CreationName=""
+      DTS:DTSID="{3097E629-1060-4534-B2F8-72FBAFBDD72C}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 4"
+      DTS:To="Package\Grado_Academico" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 5]"
+      DTS:CreationName=""
+      DTS:DTSID="{7B3E88BE-EF0E-4B3D-8DA2-5EC0938F634D}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 5"
+      DTS:To="Package\Lugar_Barrera" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 6]"
+      DTS:CreationName=""
+      DTS:DTSID="{17E5048F-6FE3-4B43-BBD6-6A3B78FDF57B}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 6"
+      DTS:To="Package\Barrera_Capacidad" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 7]"
+      DTS:CreationName=""
+      DTS:DTSID="{B0F06FBF-9863-4943-BC1D-0A04D7D8BE04}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 7"
+      DTS:To="Package\Metodo_Comunicación" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 8]"
+      DTS:CreationName=""
+      DTS:DTSID="{392E5D62-519F-4ED1-AAD2-60653D42989E}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 8"
+      DTS:To="Package\Institución" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción 9]"
+      DTS:CreationName=""
+      DTS:DTSID="{5B37B157-D258-427F-A87D-AD5BEF2457FD}"
+      DTS:From="Package\Limpieza"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción 9"
+      DTS:To="Package\Carrera" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
+<!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
+<!--El paquete podrá cargarse normalmente, pero se perderá la información de diseño anterior y el diseñador reorganizará los elementos automáticamente en la superficie de diseño.-->
+<Objects
+  Version="8">
+  <!--Cada uno de los nodos siguientes contiene propiedades que no afectan al comportamiento en tiempo de ejecución.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="185,42"
+          Id="Package\Ayuda_Biomecanicas"
+          TopLeft="433.301587301587,115.52380952381" />
+        <NodeLayout
+          Size="174,42"
+          Id="Package\Barrera_Capacidad"
+          TopLeft="220.285714285714,256.698412698413" />
+        <NodeLayout
+          Size="116,42"
+          Id="Package\Carrera"
+          TopLeft="545.460317460318,264.31746031746" />
+        <NodeLayout
+          Size="157,42"
+          Id="Package\Discapacidades"
+          TopLeft="269.301587301587,114.285714285714" />
+        <NodeLayout
+          Size="113,42"
+          Id="Package\Distrito"
+          TopLeft="148.529581529581,110.608946608947" />
+        <NodeLayout
+          Size="170,42"
+          Id="Package\Grado_Academico"
+          TopLeft="626.430014430014,119.796536796537" />
+        <NodeLayout
+          Size="129,42"
+          Id="Package\Institución"
+          TopLeft="402.304473304473,257.764790764791" />
+        <NodeLayout
+          Size="123,42"
+          Id="Package\Limpieza"
+          TopLeft="419.454545454546,36.7460317460317" />
+        <NodeLayout
+          Size="150,42"
+          Id="Package\Lugar_Barrera"
+          TopLeft="802.587301587301,118.396825396825" />
+        <NodeLayout
+          Size="192,42"
+          Id="Package\Metodo_Comunicación"
+          TopLeft="20.0158730158731,253.31746031746" />
+        <NodeLayout
+          Size="195,42"
+          Id="Package\Persona_Discapacitado"
+          TopLeft="384.587301587302,408.567099567099" />
+        <NodeLayout
+          Size="124,42"
+          Id="Package\Provincia"
+          TopLeft="18.2063492063492,103.857142857143" />
+        <NodeLayout
+          Size="149,42"
+          Id="Package\Tipo_Vivienda"
+          TopLeft="802.682539682539,265.84126984127" />
+        <NodeLayout
+          Size="121,42"
+          Id="Package\Vivienda"
+          TopLeft="671.952380952381,265.619047619048" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción]"
+          TopLeft="432.300699300699,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-352.09435009435,25.1111111111111"
+              Start="0,0"
+              End="-352.09435009435,17.6111111111111">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,0.338909007300119" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,0.338909007300119"
+                    Point2="0,4.33890900730012"
+                    Point3="-4,4.33890900730012" />
+                  <mssgle:LineSegment
+                    End="-348.09435009435,4.33890900730012" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-348.09435009435,4.33890900730012"
+                    Point2="-352.09435009435,4.33890900730012"
+                    Point3="-352.09435009435,8.33890900730012" />
+                  <mssgle:LineSegment
+                    End="-352.09435009435,17.6111111111111" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 1]"
+          TopLeft="449.993006993007,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-244.963425463426,31.8629148629149"
+              Start="0,0"
+              End="-244.963425463426,24.3629148629149">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,6.5721497706454" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,6.5721497706454"
+                    Point2="0,10.5721497706454"
+                    Point3="-4,10.5721497706454" />
+                  <mssgle:LineSegment
+                    End="-240.963425463426,10.5721497706454" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-240.963425463426,10.5721497706454"
+                    Point2="-244.963425463426,10.5721497706454"
+                    Point3="-244.963425463426,14.5721497706454" />
+                  <mssgle:LineSegment
+                    End="-244.963425463426,24.3629148629149" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 10]"
+          TopLeft="511.916083916084,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="220.536297036297,186.873015873016"
+              Start="0,0"
+              End="220.536297036297,179.373015873016">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,58.0046697046279" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,58.0046697046279"
+                    Point2="0,62.0046697046279"
+                    Point3="4,62.0046697046279" />
+                  <mssgle:LineSegment
+                    End="216.536297036297,62.0046697046279" />
+                  <mssgle:CubicBezierSegment
+                    Point1="216.536297036297,62.0046697046279"
+                    Point2="220.536297036297,62.0046697046279"
+                    Point3="220.536297036297,66.0046697046279" />
+                  <mssgle:LineSegment
+                    End="220.536297036297,179.373015873016" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 11]"
+          TopLeft="520.762237762238,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="356.420301920302,187.095238095238"
+              Start="0,0"
+              End="356.420301920302,179.595238095238">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,44.7848887127667" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,44.7848887127667"
+                    Point2="0,48.7848887127667"
+                    Point3="4,48.7848887127667" />
+                  <mssgle:LineSegment
+                    End="352.420301920302,48.7848887127667" />
+                  <mssgle:CubicBezierSegment
+                    Point1="352.420301920302,48.7848887127667"
+                    Point2="356.420301920302,48.7848887127667"
+                    Point3="356.420301920302,52.7848887127667" />
+                  <mssgle:LineSegment
+                    End="356.420301920302,179.595238095238" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 12]"
+          TopLeft="80.2063492063492,145.857142857143">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="322.765567765568,262.709956709956"
+              Start="0,0"
+              End="322.765567765568,255.209956709956">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,217.032107620226" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,217.032107620226"
+                    Point2="0,221.032107620226"
+                    Point3="4,221.032107620226" />
+                  <mssgle:LineSegment
+                    End="318.765567765568,221.032107620226" />
+                  <mssgle:CubicBezierSegment
+                    Point1="318.765567765568,221.032107620226"
+                    Point2="322.765567765568,221.032107620226"
+                    Point3="322.765567765568,225.032107620226" />
+                  <mssgle:LineSegment
+                    End="322.765567765568,255.209956709956" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 13]"
+          TopLeft="205.029581529581,152.608946608947">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="226.711566211566,255.958152958153"
+              Start="0,0"
+              End="226.711566211566,248.458152958153">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,168.521647899207" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,168.521647899207"
+                    Point2="0,172.521647899207"
+                    Point3="4,172.521647899207" />
+                  <mssgle:LineSegment
+                    End="222.711566211566,172.521647899207" />
+                  <mssgle:CubicBezierSegment
+                    Point1="222.711566211566,172.521647899207"
+                    Point2="226.711566211566,172.521647899207"
+                    Point3="226.711566211566,176.521647899207" />
+                  <mssgle:LineSegment
+                    End="226.711566211566,248.458152958153" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 14]"
+          TopLeft="347.801587301587,156.285714285714">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="112.708791208791,252.281385281385"
+              Start="0,0"
+              End="112.708791208791,244.781385281385">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,137.834844020473" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,137.834844020473"
+                    Point2="0,141.834844020473"
+                    Point3="4,141.834844020473" />
+                  <mssgle:LineSegment
+                    End="108.708791208791,141.834844020473" />
+                  <mssgle:CubicBezierSegment
+                    Point1="108.708791208791,141.834844020473"
+                    Point2="112.708791208791,141.834844020473"
+                    Point3="112.708791208791,145.834844020473" />
+                  <mssgle:LineSegment
+                    End="112.708791208791,244.781385281385" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 15]"
+          TopLeft="525.801587301587,157.52380952381">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-36.5219780219779,251.04329004329"
+              Start="0,0"
+              End="-36.5219780219779,243.54329004329">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,126.328638185488" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,126.328638185488"
+                    Point2="0,130.328638185488"
+                    Point3="-4,130.328638185488" />
+                  <mssgle:LineSegment
+                    End="-32.5219780219779,130.328638185488" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-32.5219780219779,130.328638185488"
+                    Point2="-36.5219780219779,130.328638185488"
+                    Point3="-36.5219780219779,134.328638185488" />
+                  <mssgle:LineSegment
+                    End="-36.5219780219779,243.54329004329" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 16]"
+          TopLeft="711.430014430014,161.796536796537">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-193.381174381174,246.770562770563"
+              Start="0,0"
+              End="-193.381174381174,239.270562770563">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,147.284976208797" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,147.284976208797"
+                    Point2="0,151.284976208797"
+                    Point3="-4,151.284976208797" />
+                  <mssgle:LineSegment
+                    End="-189.381174381174,151.284976208797" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-189.381174381174,151.284976208797"
+                    Point2="-193.381174381174,151.284976208797"
+                    Point3="-193.381174381174,155.284976208797" />
+                  <mssgle:LineSegment
+                    End="-193.381174381174,239.270562770563" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 17]"
+          TopLeft="877.587301587301,160.396825396825">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-316.384615384615,248.170274170274"
+              Start="0,0"
+              End="-316.384615384615,240.670274170274">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,204.799085636125" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,204.799085636125"
+                    Point2="0,208.799085636125"
+                    Point3="-4,208.799085636125" />
+                  <mssgle:LineSegment
+                    End="-312.384615384615,208.799085636125" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-312.384615384615,208.799085636125"
+                    Point2="-316.384615384615,208.799085636125"
+                    Point3="-316.384615384615,212.799085636125" />
+                  <mssgle:LineSegment
+                    End="-316.384615384615,240.670274170274" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 18]"
+          TopLeft="116.015873015873,295.31746031746">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="301.340659340659,113.249639249639"
+              Start="0,0"
+              End="301.340659340659,105.749639249639">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,80.7616874809078" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,80.7616874809078"
+                    Point2="0,84.7616874809078"
+                    Point3="4,84.7616874809078" />
+                  <mssgle:LineSegment
+                    End="297.340659340659,84.7616874809078" />
+                  <mssgle:CubicBezierSegment
+                    Point1="297.340659340659,84.7616874809078"
+                    Point2="301.340659340659,84.7616874809078"
+                    Point3="301.340659340659,88.7616874809078" />
+                  <mssgle:LineSegment
+                    End="301.340659340659,105.749639249639" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 19]"
+          TopLeft="307.285714285714,298.698412698413">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="138.840048840049,109.868686868687"
+              Start="0,0"
+              End="138.840048840049,102.368686868687">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,63.3560148034149" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,63.3560148034149"
+                    Point2="0,67.3560148034149"
+                    Point3="4,67.3560148034149" />
+                  <mssgle:LineSegment
+                    End="134.840048840049,67.3560148034149" />
+                  <mssgle:CubicBezierSegment
+                    Point1="134.840048840049,67.3560148034149"
+                    Point2="138.840048840049,67.3560148034149"
+                    Point3="138.840048840049,71.3560148034149" />
+                  <mssgle:LineSegment
+                    End="138.840048840049,102.368686868687" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 2]"
+          TopLeft="467.685314685315,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-119.883727383727,35.5396825396826"
+              Start="0,0"
+              End="-119.883727383727,28.0396825396826">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,11.6210171415219" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,11.6210171415219"
+                    Point2="0,15.6210171415219"
+                    Point3="-4,15.6210171415219" />
+                  <mssgle:LineSegment
+                    End="-115.883727383727,15.6210171415219" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-115.883727383727,15.6210171415219"
+                    Point2="-119.883727383727,15.6210171415219"
+                    Point3="-119.883727383727,19.6210171415219" />
+                  <mssgle:LineSegment
+                    End="-119.883727383727,28.0396825396826" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 20]"
+          TopLeft="466.804473304473,299.764790764791">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="8.09052059052067,108.802308802309"
+              Start="0,0"
+              End="8.09052059052067,101.302308802309">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,52.4845080511678" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,52.4845080511678"
+                    Point2="0,56.4845080511678"
+                    Point3="4,56.4845080511678" />
+                  <mssgle:LineSegment
+                    End="4.09052059052067,56.4845080511678" />
+                  <mssgle:CubicBezierSegment
+                    Point1="4.09052059052067,56.4845080511678"
+                    Point2="8.09052059052067,56.4845080511678"
+                    Point3="8.09052059052067,60.4845080511678" />
+                  <mssgle:LineSegment
+                    End="8.09052059052067,101.302308802309" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 21]"
+          TopLeft="603.460317460318,306.31746031746">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-99.7960927960928,102.249639249639"
+              Start="0,0"
+              End="-99.7960927960928,94.749639249639">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,53.4856587930439" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,53.4856587930439"
+                    Point2="0,57.4856587930439"
+                    Point3="-4,57.4856587930439" />
+                  <mssgle:LineSegment
+                    End="-95.7960927960928,57.4856587930439" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-95.7960927960928,57.4856587930439"
+                    Point2="-99.7960927960928,57.4856587930439"
+                    Point3="-99.7960927960928,61.4856587930439" />
+                  <mssgle:LineSegment
+                    End="-99.7960927960928,94.749639249639" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 22]"
+          TopLeft="732.452380952381,307.619047619048">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-200.018925518925,100.948051948052"
+              Start="0,0"
+              End="-200.018925518925,93.4480519480517">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,64.0412953172856" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,64.0412953172856"
+                    Point2="0,68.0412953172856"
+                    Point3="-4,68.0412953172856" />
+                  <mssgle:LineSegment
+                    End="-196.018925518925,68.0412953172856" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-196.018925518925,68.0412953172856"
+                    Point2="-200.018925518925,68.0412953172856"
+                    Point3="-200.018925518925,72.0412953172856" />
+                  <mssgle:LineSegment
+                    End="-200.018925518925,93.4480519480517" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 23]"
+          TopLeft="877.182539682539,307.84126984127">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-330.364468864468,100.725829725829"
+              Start="0,0"
+              End="-330.364468864468,93.2258297258295">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,71.3882427974544" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,71.3882427974544"
+                    Point2="0,75.3882427974544"
+                    Point3="-4,75.3882427974544" />
+                  <mssgle:LineSegment
+                    End="-326.364468864468,75.3882427974544" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-326.364468864468,75.3882427974544"
+                    Point2="-330.364468864468,75.3882427974544"
+                    Point3="-330.364468864468,79.3882427974544" />
+                  <mssgle:LineSegment
+                    End="-330.364468864468,93.2258297258295" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 3]"
+          TopLeft="485.377622377622,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="40.4239649239648,36.7777777777778"
+              Start="0,0"
+              End="40.4239649239648,29.2777777777778">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.7029588784373" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.7029588784373"
+                    Point2="0,17.7029588784373"
+                    Point3="4,17.7029588784373" />
+                  <mssgle:LineSegment
+                    End="36.4239649239648,17.7029588784373" />
+                  <mssgle:CubicBezierSegment
+                    Point1="36.4239649239648,17.7029588784373"
+                    Point2="40.4239649239648,17.7029588784373"
+                    Point3="40.4239649239648,21.7029588784373" />
+                  <mssgle:LineSegment
+                    End="40.4239649239648,29.2777777777778" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 4]"
+          TopLeft="503.06993006993,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="208.360084360084,41.050505050505"
+              Start="0,0"
+              End="208.360084360084,33.550505050505">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,12.0258166876543" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,12.0258166876543"
+                    Point2="0,16.0258166876543"
+                    Point3="4,16.0258166876543" />
+                  <mssgle:LineSegment
+                    End="204.360084360084,16.0258166876543" />
+                  <mssgle:CubicBezierSegment
+                    Point1="204.360084360084,16.0258166876543"
+                    Point2="208.360084360084,16.0258166876543"
+                    Point3="208.360084360084,20.0258166876543" />
+                  <mssgle:LineSegment
+                    End="208.360084360084,33.550505050505" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 5]"
+          TopLeft="529.608391608392,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="347.97890997891,39.6507936507937"
+              Start="0,0"
+              End="347.97890997891,32.1507936507937">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,2.85119766133733" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,2.85119766133733"
+                    Point2="0,6.85119766133733"
+                    Point3="4,6.85119766133733" />
+                  <mssgle:LineSegment
+                    End="343.97890997891,6.85119766133733" />
+                  <mssgle:CubicBezierSegment
+                    Point1="343.97890997891,6.85119766133733"
+                    Point2="347.97890997891,6.85119766133733"
+                    Point3="347.97890997891,10.8511976613373" />
+                  <mssgle:LineSegment
+                    End="347.97890997891,32.1507936507937" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 6]"
+          TopLeft="458.839160839161,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-151.553446553447,177.952380952381"
+              Start="0,0"
+              End="-151.553446553447,170.452380952381">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,65.4713069368044" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,65.4713069368044"
+                    Point2="0,69.4713069368044"
+                    Point3="-4,69.4713069368044" />
+                  <mssgle:LineSegment
+                    End="-147.553446553447,69.4713069368044" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-147.553446553447,69.4713069368044"
+                    Point2="-151.553446553447,69.4713069368044"
+                    Point3="-151.553446553447,73.4713069368044" />
+                  <mssgle:LineSegment
+                    End="-151.553446553447,170.452380952381" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 7]"
+          TopLeft="441.146853146853,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-325.13098013098,174.571428571429"
+              Start="0,0"
+              End="-325.13098013098,167.071428571429">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,41.5193184069744" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,41.5193184069744"
+                    Point2="0,45.5193184069744"
+                    Point3="-4,45.5193184069744" />
+                  <mssgle:LineSegment
+                    End="-321.13098013098,45.5193184069744" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-321.13098013098,45.5193184069744"
+                    Point2="-325.13098013098,45.5193184069744"
+                    Point3="-325.13098013098,49.5193184069744" />
+                  <mssgle:LineSegment
+                    End="-325.13098013098,167.071428571429" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 8]"
+          TopLeft="476.531468531469,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-9.72699522699526,179.018759018759"
+              Start="0,0"
+              End="-9.72699522699526,171.518759018759">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,82.1705606175278" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,82.1705606175278"
+                    Point2="0,86.1705606175278"
+                    Point3="-4,86.1705606175278" />
+                  <mssgle:LineSegment
+                    End="-5.72699522699526,86.1705606175278" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-5.72699522699526,86.1705606175278"
+                    Point2="-9.72699522699526,86.1705606175278"
+                    Point3="-9.72699522699526,90.1705606175278" />
+                  <mssgle:LineSegment
+                    End="-9.72699522699526,171.518759018759" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción 9]"
+          TopLeft="494.223776223776,78.7460317460317">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="109.236541236541,185.571428571428"
+              Start="0,0"
+              End="109.236541236541,178.071428571428">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,77.5655700766111" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,77.5655700766111"
+                    Point2="0,81.5655700766111"
+                    Point3="4,81.5655700766111" />
+                  <mssgle:LineSegment
+                    End="105.236541236541,81.5655700766111" />
+                  <mssgle:CubicBezierSegment
+                    Point1="105.236541236541,81.5655700766111"
+                    Point2="109.236541236541,81.5655700766111"
+                    Point3="109.236541236541,85.5655700766111" />
+                  <mssgle:LineSegment
+                    End="109.236541236541,178.071428571428" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Distrito">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="144,42"
+          Id="Package\Distrito\Excel Source"
+          TopLeft="91,68" />
+        <NodeLayout
+          Size="177,42"
+          Id="Package\Distrito\OLE DB Destination"
+          TopLeft="239,175" />
+        <NodeLayout
+          Size="99,42"
+          Id="Package\Distrito\Sort"
+          TopLeft="749.777777777778,104.333333333333" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\Distrito\Data Conversion"
+          TopLeft="305,72" />
+        <EdgeLayout
+          Id="Package\Distrito.Paths[Excel Source Output]"
+          TopLeft="235,91">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="70,0"
+              Start="0,0"
+              End="62.5,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="62.5,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="159,42"
+          Id="Package\Distrito\Conditional Split"
+          TopLeft="540.333333333333,42.1111111111111" />
+        <EdgeLayout
+          Id="Package\Distrito.Paths[Data Conversion Output]"
+          TopLeft="466,93">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="74.3333333333334,-29.8888888888889"
+              Start="0,0"
+              End="66.8333333333334,-29.8888888888889">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="33.1666666666667,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="33.1666666666667,0"
+                    Point2="37.1666666666667,0"
+                    Point3="37.1666666666667,-4" />
+                  <mssgle:LineSegment
+                    End="37.1666666666667,-25.8888888888889" />
+                  <mssgle:CubicBezierSegment
+                    Point1="37.1666666666667,-25.8888888888889"
+                    Point2="37.1666666666667,-29.8888888888889"
+                    Point3="41.1666666666667,-29.8888888888889" />
+                  <mssgle:LineSegment
+                    End="66.8333333333334,-29.8888888888889" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Distrito.Paths[Sort Output]"
+          TopLeft="799.277777777778,146.333333333333">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-471.777777777778,28.6666666666667"
+              Start="0,0"
+              End="-471.777777777778,21.1666666666667">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,10.3333333333333" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,10.3333333333333"
+                    Point2="0,14.3333333333333"
+                    Point3="-4,14.3333333333333" />
+                  <mssgle:LineSegment
+                    End="-467.777777777778,14.3333333333333" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-467.777777777778,14.3333333333333"
+                    Point2="-471.777777777778,14.3333333333333"
+                    Point3="-471.777777777778,18.3333333333333" />
+                  <mssgle:LineSegment
+                    End="-471.777777777778,21.1666666666667" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Distrito.Paths[Case 1]"
+          TopLeft="699.333333333333,63.1111111111111">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="50.4444444444445,62.2222222222222"
+              Start="0,0"
+              End="42.9444444444445,62.2222222222222">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="21.2222222222222,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="21.2222222222222,0"
+                    Point2="25.2222222222222,0"
+                    Point3="25.2222222222222,4" />
+                  <mssgle:LineSegment
+                    End="25.2222222222222,58.2222222222222" />
+                  <mssgle:CubicBezierSegment
+                    Point1="25.2222222222222,58.2222222222222"
+                    Point2="25.2222222222222,62.2222222222222"
+                    Point3="29.2222222222222,62.2222222222222" />
+                  <mssgle:LineSegment
+                    End="42.9444444444445,62.2222222222222" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="10.0041362847222,-15.5537109375,30.436171875,9.5537109375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <TaskHost
+    design-time-name="Package\Provincia">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="144,42"
+          Id="Package\Provincia\Excel Source"
+          TopLeft="43.3333333333333,36.2222222222222" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\Provincia\Data Conversion"
+          TopLeft="294.444444444444,35.5555555555556" />
+        <EdgeLayout
+          Id="Package\Provincia.Paths[Excel Source Output]"
+          TopLeft="187.333333333333,56.8888888888889">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="107.111111111111,0"
+              Start="0,0"
+              End="99.6111111111111,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="99.6111111111111,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="99,42"
+          Id="Package\Provincia\Sort"
+          TopLeft="631.111111111111,53.3333333333333" />
+        <NodeLayout
+          Size="177,42"
+          Id="Package\Provincia\OLE DB Destination"
+          TopLeft="837.777777777778,104.444444444444" />
+        <EdgeLayout
+          Id="Package\Provincia.Paths[Sort Output]"
+          TopLeft="730.111111111111,74.3333333333333">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="107.666666666667,51.1111111111111"
+              Start="0,0"
+              End="100.166666666667,51.1111111111111">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="49.8333333333333,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="49.8333333333333,0"
+                    Point2="53.8333333333333,0"
+                    Point3="53.8333333333333,4" />
+                  <mssgle:LineSegment
+                    End="53.8333333333333,47.1111111111111" />
+                  <mssgle:CubicBezierSegment
+                    Point1="53.8333333333333,47.1111111111111"
+                    Point2="53.8333333333333,51.1111111111111"
+                    Point3="57.8333333333333,51.1111111111111" />
+                  <mssgle:LineSegment
+                    End="100.166666666667,51.1111111111111" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="159,42"
+          Id="Package\Provincia\Conditional Split"
+          TopLeft="461.111111111111,137.777777777778" />
+        <EdgeLayout
+          Id="Package\Provincia.Paths[Data Conversion Output]"
+          TopLeft="374.944444444444,77.5555555555555">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="165.666666666667,60.2222222222222"
+              Start="0,0"
+              End="165.666666666667,52.7222222222222">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,26.1111111111111" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,26.1111111111111"
+                    Point2="0,30.1111111111111"
+                    Point3="4,30.1111111111111" />
+                  <mssgle:LineSegment
+                    End="161.666666666667,30.1111111111111" />
+                  <mssgle:CubicBezierSegment
+                    Point1="161.666666666667,30.1111111111111"
+                    Point2="165.666666666667,30.1111111111111"
+                    Point3="165.666666666667,34.1111111111111" />
+                  <mssgle:LineSegment
+                    End="165.666666666667,52.7222222222222" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Provincia.Paths[Case 1]"
+          TopLeft="565.777777777778,137.777777777778">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="114.833333333333,-42.4444444444445"
+              Start="0,0"
+              End="114.833333333333,-34.9444444444445">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-13.2314930123149" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-13.2314930123149"
+                    Point2="0,-17.2314930123149"
+                    Point3="4,-17.2314930123149" />
+                  <mssgle:LineSegment
+                    End="110.833333333333,-17.2314930123149" />
+                  <mssgle:CubicBezierSegment
+                    Point1="110.833333333333,-17.2314930123149"
+                    Point2="114.833333333333,-17.2314930123149"
+                    Point3="114.833333333333,-21.2314930123149" />
+                  <mssgle:LineSegment
+                    End="114.833333333333,-34.9444444444445" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="42.1985807291667,-12.2314930123149,30.436171875,9.5537109375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Provincia\Excel Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Provincia\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Distrito\Excel Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Distrito\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36631.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "ETL_discapacitado", "ETL_discapacitado\ETL_discapacitado.dtproj", "{FE23582A-513B-4BAB-8FB6-FF2AFA26B7BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE23582A-513B-4BAB-8FB6-FF2AFA26B7BC}.Development|Default.ActiveCfg = Development
+		{FE23582A-513B-4BAB-8FB6-FF2AFA26B7BC}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {874D9A5E-6E14-4BED-B797-F9DB0A54DF4F}
+	EndGlobalSection
+EndGlobal
